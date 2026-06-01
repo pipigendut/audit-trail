@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/spec/event.schema.json",
+  "title": "Audittrail Event",
+  "type": "object",
+  "required": [
+    "id",
+    "action",
+    "resource_type",
+    "resource_id",
+    "source_database",
+    "field_changes",
+    "metadata",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "SDK-generated event id, usually UUID."
+    },
+    "action": {
+      "type": "string",
+      "description": "Business action name, e.g. member.updated."
+    },
+    "resource_type": {
+      "type": "string",
+      "description": "Business resource type, not necessarily table/class name."
+    },
+    "resource_id": {
+      "type": "string"
+    },
+    "source_database": {
+      "type": "string",
+      "description": "Logical source database name, e.g. primary, reporting, members_db, tenant_a."
+    },
+    "actor_id": {
+      "type": "string"
+    },
+    "actor_type": {
+      "type": "string"
+    },
+    "field_changes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["from", "to"],
+        "properties": {
+          "from": {},
+          "to": {}
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": {}
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,4 @@
+source "https://rubygems.org"
+
+gem "rails", ">= 6.1", "< 9.0"
+gem "audittrail-rails", path: "../../sdk/ruby"
