@@ -7,7 +7,7 @@ Requires Go `1.22.0` or newer.
 Install:
 
 ```sh
-go get github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go
+go get github.com/pipigendut/audit-trail/sdk/go
 ```
 
 Explicit track:

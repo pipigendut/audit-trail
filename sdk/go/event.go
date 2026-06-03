@@ -1,6 +1,6 @@
 package audit
 
-import "github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/event"
+import "github.com/pipigendut/audit-trail/sdk/go/event"
 
 type Event = event.Event
 type ChangeSet = event.ChangeSet

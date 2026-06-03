@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/event"
+	"github.com/pipigendut/audit-trail/sdk/go/event"
 )
 
 var ErrDriverClosed = errors.New("audit: driver closed")

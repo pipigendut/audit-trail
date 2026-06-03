@@ -3,7 +3,7 @@ package queue
 import (
 	"errors"
 
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/event"
+	"github.com/pipigendut/audit-trail/sdk/go/event"
 )
 
 var (

@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"strings"
 
-	audit "github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go"
 	"github.com/gin-gonic/gin"
+	audit "github.com/pipigendut/audit-trail/sdk/go"
 )
 
 // GinMiddleware meng-inject actor dan request metadata ke context.

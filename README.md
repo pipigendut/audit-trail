@@ -22,13 +22,13 @@ Track()
 ### Installca
 
 ```sh
-go get github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go
+go get github.com/pipigendut/audit-trail/sdk/go
 ```
 
 Optional GORM helper:
 
 ```go
-import auditgorm "github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/gorm"
+import auditgorm "github.com/pipigendut/audit-trail/sdk/go/gorm"
 ```
 
 ### Environment Variables
@@ -38,7 +38,7 @@ If you prefer, you can still build `audit.Config{}` manually at startup.
 
 ```go
 import (
-    audit "github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go"
+    audit "github.com/pipigendut/audit-trail/sdk/go"
 )
 
 func newAuditClient() *audit.Client {
@@ -105,7 +105,7 @@ import (
     "os/signal"
     "syscall"
 
-    audit "github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go"
+    audit "github.com/pipigendut/audit-trail/sdk/go"
 )
 
 func main() {
@@ -132,7 +132,7 @@ func main() {
 
 ```go
 import (
-    auditgin "github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/middleware"
+    auditgin "github.com/pipigendut/audit-trail/sdk/go/middleware"
 )
 
 r := gin.New()

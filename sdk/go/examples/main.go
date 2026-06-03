@@ -4,9 +4,9 @@ import (
 	"context"
 	"log"
 
-	audit "github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go"
-	auditgin "github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/middleware"
 	"github.com/gin-gonic/gin"
+	audit "github.com/pipigendut/audit-trail/sdk/go"
+	auditgin "github.com/pipigendut/audit-trail/sdk/go/middleware"
 )
 
 func main() {

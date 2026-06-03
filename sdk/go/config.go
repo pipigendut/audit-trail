@@ -5,7 +5,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/driver"
+	"github.com/pipigendut/audit-trail/sdk/go/driver"
 )
 
 type Config struct {

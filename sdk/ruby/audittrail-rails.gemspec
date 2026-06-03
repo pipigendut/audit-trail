@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.authors = ["Audittrail"]
   spec.summary = "Audittrail SDK integration for Rails"
   spec.description = "Rails middleware and client for sending audit trail events."
-  spec.homepage = "https://github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail"
+  spec.homepage = "https://github.com/pipigendut/audit-trail"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.1.2"
 

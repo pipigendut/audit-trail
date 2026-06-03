@@ -4,7 +4,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/event"
+	"github.com/pipigendut/audit-trail/sdk/go/event"
 )
 
 type InMemoryQueue struct {

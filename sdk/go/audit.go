@@ -6,11 +6,11 @@ import (
 	"os"
 	"time"
 
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/diff"
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/driver"
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/queue"
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/worker"
 	"github.com/google/uuid"
+	"github.com/pipigendut/audit-trail/sdk/go/diff"
+	"github.com/pipigendut/audit-trail/sdk/go/driver"
+	"github.com/pipigendut/audit-trail/sdk/go/queue"
+	"github.com/pipigendut/audit-trail/sdk/go/worker"
 )
 
 type Client struct {

@@ -1,4 +1,4 @@
-module github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go
+module github.com/pipigendut/audit-trail/sdk/go
 
 go 1.25.0
 

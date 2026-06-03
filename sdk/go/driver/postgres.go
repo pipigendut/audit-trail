@@ -8,8 +8,8 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/event"
 	_ "github.com/jackc/pgx/v5/stdlib"
+	"github.com/pipigendut/audit-trail/sdk/go/event"
 )
 
 type PostgresDriver struct {

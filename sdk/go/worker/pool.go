@@ -5,9 +5,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/driver"
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/event"
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/queue"
+	"github.com/pipigendut/audit-trail/sdk/go/driver"
+	"github.com/pipigendut/audit-trail/sdk/go/event"
+	"github.com/pipigendut/audit-trail/sdk/go/queue"
 )
 
 type WorkerPool struct {

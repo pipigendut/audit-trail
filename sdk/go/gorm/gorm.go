@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	audit "github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go"
+	audit "github.com/pipigendut/audit-trail/sdk/go"
 	"gorm.io/gorm"
 )
 

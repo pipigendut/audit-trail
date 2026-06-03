@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/spec/event.schema.json",
+  "$id": "https://github.com/pipigendut/audit-trail/spec/event.schema.json",
   "title": "Audittrail Event",
   "type": "object",
   "required": [

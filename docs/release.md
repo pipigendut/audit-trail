@@ -51,7 +51,7 @@ ruby/v1.0.1
 Why Go uses `sdk/go/vX.Y.Z`: the Go module lives in the `sdk/go` subdirectory. Go tooling expects submodule tags to include the subdirectory prefix. This makes installs like this work reliably:
 
 ```sh
-go get github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go@v1.2.0
+go get github.com/pipigendut/audit-trail/sdk/go@v1.2.0
 ```
 
 If the team also wants human-friendly internal aliases, you may add `go/v1.2.0`, but do not rely on that alias for Go module resolution.
@@ -83,7 +83,7 @@ If the team also wants human-friendly internal aliases, you may add `go/v1.2.0`,
 6. Consumers install:
 
    ```sh
-   go get github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go@v1.2.0
+   go get github.com/pipigendut/audit-trail/sdk/go@v1.2.0
    ```
 
 ## Ruby Release Flow
@@ -147,13 +147,13 @@ Go v2+ requires the module path to include `/v2`.
 For Go SDK v2:
 
 ```go
-module github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/v2
+module github.com/pipigendut/audit-trail/sdk/go/v2
 ```
 
 Install:
 
 ```sh
-go get github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/v2@v2.0.0
+go get github.com/pipigendut/audit-trail/sdk/go/v2@v2.0.0
 ```
 
 Tag:

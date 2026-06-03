@@ -28,11 +28,11 @@ case "$SDK" in
     MODULE="$(sed -n 's/^module //p' "$ROOT/sdk/go/go.mod")"
     case "$VERSION" in
       0.*|1.*)
-        EXPECTED="github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go"
+        EXPECTED="github.com/pipigendut/audit-trail/sdk/go"
         ;;
       *)
         MAJOR="${VERSION%%.*}"
-        EXPECTED="github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/v$MAJOR"
+        EXPECTED="github.com/pipigendut/audit-trail/sdk/go/v$MAJOR"
         ;;
     esac
     if [ "$MODULE" != "$EXPECTED" ]; then

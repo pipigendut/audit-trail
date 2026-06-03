@@ -5,8 +5,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/driver"
-	"github.com/DarmawanAryansyahTeknologi/Coinx-Service-Audit-Trail/sdk/go/queue"
+	"github.com/pipigendut/audit-trail/sdk/go/driver"
+	"github.com/pipigendut/audit-trail/sdk/go/queue"
 )
 
 func TestTrackEnrichesAndFlushesEvent(t *testing.T) {
